@@ -1,24 +1,24 @@
-"""Write the seven-day desk-break bounty entry using only the standard library."""
+"""Save a week of gentle seated pauses for the workday."""
 
 import os
 from pathlib import Path
 
 
-PLAN = """Desk reset | 5 min/day | No equipment. Sit tall, feet flat; move slowly; breathe through your nose; stop any move that hurts. All seated.
-D1 10:00 Neck: ear toward shoulder, 15 sec/side; chin back level 5x3 sec. Look far 20 sec; 3 slow breaths.
-D2 15:00 Shoulders: 10 slow backward rolls; squeeze shoulder blades 5x5 sec. Look far 20 sec; 3 slow breaths.
-D3 10:00 Upper back/posture: hug yourself 20 sec; draw elbows back 5x5 sec. Look far 20 sec; 3 slow breaths.
-D4 15:00 Low back/hips: tilt pelvis forward/back 10x; lean forward from hips 15 sec; lift each knee slightly 5x; sit tall 20 sec. Look far 20 sec; 3 slow breaths.
-D5 10:00 Wrists/hands: palms up, gently extend wrists 15 sec; spread fingers 5x; sit tall, relax shoulders. Look far 20 sec; 3 slow breaths.
-D6 15:00 Eyes/breath: look far 60 sec; blink 10x; ear toward shoulder 10 sec/side; sit tall, 5 slow breaths.
-D7 15:00 Full body: 5 shoulder rolls; hug 20 sec; 10 pelvic rocks; sit tall. Look far 20 sec; 3 slow breaths.
+PLAN = """Seated desk pauses | Each under 5 min | No equipment. Feet flat. Move slowly and gently; stop if it hurts. Never force a stretch.
+D1 09:30 Chin glide back 5x2s; ear to shoulder 10s/side. Sit tall; look far 20s; 3 easy breaths.
+D2 14:00 Roll shoulders back 5x; hug yourself 15s. Sit tall; look far 20s; 3 easy breaths.
+D3 11:00 Turn chest slightly, hips facing front, 10s/side. Sit tall; look far 20s; 3 easy breaths.
+D4 15:00 Tilt pelvis forward/back 8x; lean from hips 10s. Sit tall; look far 20s; 3 easy breaths.
+D5 10:00 Spread fingers 3x5s; palms down, lift hands at wrists 10s. Sit tall; look far 20s; 3 easy breaths.
+D6 14:30 Straighten one knee, heel down, toes up 10s/side. Sit tall; look far 20s; 3 easy breaths.
+D7 16:00 Hug yourself 15s; roll shoulders back 5x. Sit tall; look far 20s; 3 easy breaths.
 """
 
 
 def main() -> None:
-    output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
-    output_dir.mkdir(parents=True, exist_ok=True)
-    (output_dir / "entry.txt").write_text(PLAN, encoding="utf-8")
+    destination = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    destination.mkdir(parents=True, exist_ok=True)
+    (destination / "entry.txt").write_text(PLAN, encoding="utf-8")
 
 
 if __name__ == "__main__":
